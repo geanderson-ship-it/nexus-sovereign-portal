@@ -50,6 +50,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { CustomVideoPlayer } from '@/components/ui/custom-video-player';
+import { HotelPilotBanner } from '@/components/HotelPilotBanner';
 import { getVideoUrl } from '@/lib/video-helper';
 
 export default function NexusRotasHoteisPage() {
@@ -112,6 +113,11 @@ export default function NexusRotasHoteisPage() {
             <ArrowLeft className="w-4 h-4" />
             Voltar para o Início
           </Link>
+        </div>
+
+        {/* BANNER VIP EXCLUSIVO - REDES HOTELEIRAS (TOPO DA PÁGINA) */}
+        <div className="mb-16">
+          <HotelPilotBanner />
         </div>
 
         {/* HERO CARD */}
@@ -180,6 +186,7 @@ export default function NexusRotasHoteisPage() {
           <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-black to-transparent z-20 pointer-events-none" />
         </section>
 
+        
         {/* DETAILS SECTION: O LOBBY INTELIGENTE & A HOSPITALITY SUITE */}
         <section className="py-12 space-y-12 border-t border-zinc-800/60 mt-12">
           

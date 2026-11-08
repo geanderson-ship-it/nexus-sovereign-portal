@@ -32,12 +32,14 @@ import {
 } from '@/components/github-style-portal';
 
 import { CustomVideoPlayer } from '@/components/ui/custom-video-player';
+import { HotelPilotModalGate } from '@/components/HotelPilotModalGate';
 
 export default function HomePage() {
     const { t } = useLocale();
 
     return (
         <div className="min-h-screen bg-[#080b10] text-[#f0f6fc] font-sans selection:bg-blue-500/30 relative">
+            <HotelPilotModalGate />
             <WelcomeAmbassadorGate />
 
             {/* BACKGROUND IMAGE */}
@@ -143,6 +145,7 @@ export default function HomePage() {
                 <div className="absolute bottom-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
             </section>
 
+            
             {/* Section 2: Divisões da Holding */}
             <section className="py-16 md:py-24 border-y border-white/5">
                 <div className="container flex flex-col items-center gap-0">
