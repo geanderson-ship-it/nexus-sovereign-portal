@@ -32,14 +32,12 @@ import {
 } from '@/components/github-style-portal';
 
 import { CustomVideoPlayer } from '@/components/ui/custom-video-player';
-import { HotelPilotModalGate } from '@/components/HotelPilotModalGate';
 
 export default function HomePage() {
     const { t } = useLocale();
 
     return (
         <div className="min-h-screen bg-[#080b10] text-[#f0f6fc] font-sans selection:bg-blue-500/30 relative">
-            <HotelPilotModalGate />
             <WelcomeAmbassadorGate />
 
             {/* BACKGROUND IMAGE */}
