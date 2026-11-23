@@ -63,8 +63,26 @@ export default function HomePage() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 1, delay: 0.6 }}
-                        className="text-center max-w-5xl mx-auto mt-8 md:mt-12 relative z-20 flex flex-col items-center"
+                        className="text-center max-w-5xl mx-auto mt-6 md:mt-8 relative z-20 flex flex-col items-center"
                     >
+                        {/* Menu de Destaque: Conheça Nossos Parceiros */}
+                        <div className="mb-6 md:mb-8 flex items-center justify-center">
+                            <Link 
+                                href="/parceiros"
+                                className="group relative inline-flex items-center gap-3 px-7 py-3 rounded-full border border-blue-500/40 bg-gradient-to-r from-blue-950/80 via-slate-900/90 to-blue-950/80 backdrop-blur-xl shadow-[0_0_30px_rgba(37,99,235,0.35)] hover:shadow-[0_0_45px_rgba(37,99,235,0.7)] hover:border-blue-400 hover:scale-105 transition-all duration-300"
+                            >
+                                <span className="flex h-2.5 w-2.5 relative">
+                                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75" />
+                                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-500" />
+                                </span>
+                                <Handshake className="w-5 h-5 text-cyan-300 group-hover:rotate-12 transition-transform duration-300" />
+                                <span className="text-sm md:text-base font-bold uppercase tracking-wider text-white font-headline drop-shadow-[0_0_12px_rgba(255,255,255,0.5)]">
+                                    Conheça Nossos Parceiros
+                                </span>
+                                <ArrowRight className="w-4 h-4 text-cyan-400 group-hover:translate-x-1.5 transition-transform duration-300" />
+                            </Link>
+                        </div>
+
                         {/* Nexus Logo Image (Restored) */}
                         <div className="relative w-full max-w-5xl mx-auto aspect-video mb-12 overflow-hidden rounded-[16px] md:rounded-[32px] border border-white/10 bg-black/40 shadow-[0_0_50px_rgba(37,99,235,0.4)]">
                             <Image
