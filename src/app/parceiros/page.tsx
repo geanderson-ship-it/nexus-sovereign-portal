@@ -26,23 +26,24 @@ import { motion } from 'framer-motion';
 export default function ParceirosPage() {
   const parceiros = [
     {
-      id: 'kriptacorp',
-      name: 'KriptaCorp',
-      tagline: 'Infraestrutura Digital Soberana & BPO Cognitivo',
-      badge: 'Tecnologia Homologada',
-      badgeColor: 'border-blue-500/40 text-blue-400 bg-blue-500/10',
-      description: 'Arquitetura de dados independente com computação soberana, cibersegurança anti-bot e inteligência de automação financeira.',
-      lead: 'Fundada pelo arquiteto e engenheiro de software Jésus Manoel de Paula Junior (Jota Júnior), a KriptaCorp provê a robustez de backend para operações de missão crítica.',
+      id: 'inside-training',
+      name: 'Inside Training',
+      tagline: 'Formação Profissional, Consultoria & I.A. • Angola',
+      badge: 'Aliança Internacional',
+      badgeColor: 'border-cyan-500/40 text-cyan-300 bg-cyan-500/10',
+      description: 'Aliança estratégica bilateral Brasil ⇄ Angola focada na transformação de pessoas e organizações através de educação corporativa, tecnologia e inteligência artificial.',
+      lead: 'Liderada em Angola por Edvânio Vunge, a Inside Training impulsiona empresas e instituições de ensino com formação prática orientada a resultados e desenvolvimento organizacional.',
       features: [
-        'Lastro: BPO financeiro e leitura de títulos automatizada pelo WhatsApp',
-        'Base-K: Computação e dados em infraestrutura própria sem dependências externas',
-        'Túmulo: Blindagem de cibersegurança ativa anti-varredura e anti-bot',
-        'Dados 100% processados em território nacional com soberania total'
+        'Formação prática em liderança, vendas, atendimento e recursos humanos',
+        'Inteligência artificial aplicada ao trabalho, produtividade e educação',
+        'Consultoria empresarial e desenvolvimento organizacional de alto impacto',
+        'Aliança bilateral Brasil ⇄ Angola conectada ao ecossistema soberano Nexus'
       ],
-      url: 'https://kriptacorp.com/',
-      buttonText: 'Acessar KriptaCorp Oficial',
-      icon: Cpu,
-      gradient: 'from-blue-600/20 via-cyan-500/10 to-transparent'
+      url: 'https://insidetraining.lovable.app/',
+      buttonText: 'Acessar Inside Training Oficial',
+      icon: GraduationCap,
+      logo: '/inside-training-logo.jpg',
+      gradient: 'from-cyan-600/20 via-blue-500/10 to-transparent'
     },
     {
       id: 'brasil-carbono',
@@ -61,6 +62,8 @@ export default function ParceirosPage() {
       url: 'https://brcarbono.com.br/',
       buttonText: 'Acessar Brasil Carbono Oficial',
       icon: Trees,
+      logo: '/brasil-carbono-logo.png',
+      logoBg: 'bg-white',
       gradient: 'from-emerald-600/20 via-teal-500/10 to-transparent'
     },
     {
@@ -70,7 +73,7 @@ export default function ParceirosPage() {
       badge: 'Eficiência Empresarial',
       badgeColor: 'border-amber-500/40 text-amber-400 bg-amber-500/10',
       description: 'Operações complexas viram caixa, eficiência e previsibilidade através de uma esteira integrada de gestão comercial e financeira.',
-      lead: 'Plataforma executiva completa com dashboard analítico, gestão de funil de vendas, acompanhamento de contratos e controle financeiro de alta precisão.',
+      lead: 'Liderada pelo CEO Carlos Reimer, a OPTIMIZAR oferece plataforma executiva completa com dashboard analítico, gestão de funil de vendas, contratos e controle financeiro de alta precisão.',
       features: [
         'Dashboard executivo em tempo real com indicadores-chave de DRE',
         'CRM completo: gestão qualificada de leads, clientes e contatos',
@@ -80,6 +83,7 @@ export default function ParceirosPage() {
       url: 'https://sa-y537p33zormhm4jtlzt62pennm.goskip.app/2kn4oal46uutlin74l6chopkua/#inicio',
       buttonText: 'Acessar OPTIMIZAR Oficial',
       icon: TrendingUp,
+      logo: '/optimizar-logo.jpg',
       gradient: 'from-amber-600/20 via-yellow-500/10 to-transparent'
     }
   ];
@@ -137,26 +141,37 @@ export default function ParceirosPage() {
                   
                   {/* Content Top */}
                   <div className="relative z-10 space-y-5">
-                    <div className="flex items-center justify-between gap-3">
-                      <div className="flex items-center gap-3">
-                        <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-cyan-400 shadow-inner group-hover:scale-110 group-hover:text-cyan-300 transition-all">
+                    <div className="flex items-start justify-between gap-3 md:min-h-[148px]">
+                      <div className="flex items-start gap-3">
+                        <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-cyan-400 shadow-inner group-hover:scale-110 group-hover:text-cyan-300 transition-all shrink-0">
                           <IconComponent className="w-6 h-6" />
                         </div>
                         <div>
-                          <h2 className="text-xl md:text-2xl font-bold font-headline text-white group-hover:text-cyan-300 transition-colors">
+                          <h2 className="text-xl md:text-2xl font-bold font-headline text-white group-hover:text-cyan-300 transition-colors leading-tight">
                             {parceiro.name}
                           </h2>
-                          <p className="text-xs text-slate-400 font-medium">
+                          <p className="text-xs text-slate-400 font-medium mt-1">
                             {parceiro.tagline}
                           </p>
                         </div>
                       </div>
-                      <span className={`text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-full border ${parceiro.badgeColor}`}>
+                      <span className={`text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-full border shrink-0 ${parceiro.badgeColor}`}>
                         {parceiro.badge}
                       </span>
                     </div>
 
-                    <p className="text-sm text-slate-300 leading-relaxed">
+                    {parceiro.logo && (
+                      <div className={`relative w-full h-36 rounded-xl overflow-hidden border border-white/10 ${parceiro.logoBg ?? 'bg-[#0b1736]'} flex items-center justify-center p-2`}>
+                        <Image
+                          src={parceiro.logo}
+                          alt={parceiro.name}
+                          fill
+                          className="object-contain p-2"
+                        />
+                      </div>
+                    )}
+
+                    <p className="text-sm text-slate-300 leading-relaxed md:min-h-[96px]">
                       {parceiro.lead}
                     </p>
 
