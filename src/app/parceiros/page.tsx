@@ -115,7 +115,7 @@ export default function ParceirosPage() {
         '🏗️ Estruturação greenfield: planejamento e implantação de novas plantas industriais e centros logísticos.'
       ],
       contacts: {
-        email: 'cruzeiroreimer@hotmail.com',
+        email: 'cruzeiroreimer@gmail.com',
         phone: '(12) 98246-2516',
         portfolio: 'https://linktr.ee/OptimizarSE'
       },
