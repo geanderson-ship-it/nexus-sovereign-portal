@@ -119,7 +119,7 @@ export default function ParceirosPage() {
         phone: '(12) 98246-2516',
         portfolio: 'https://linktr.ee/OptimizarSE'
       },
-      url: 'https://sa-y537p33zormhm4jtlzt62pennm.goskip.app/2kn4oal46uutlin74l6chopkua/#sobre',
+      url: 'https://sa-y537p33zormhm4jtlzt62pennm.goskip.app/w37xeow35stgyuec5idulnesp4/',
       buttonText: 'Acessar OPTIMIZAR Oficial',
       icon: TrendingUp,
       logo: '/optimizar-logo.jpg',
